@@ -32,6 +32,16 @@ Sensor Type: NTC 10K at 25°C
 
 Beta Value: 3950.0 K
 
+## Additional Info
+
+### Setup
+
+Gear Ratio: 33.700
+
+Wheel Diameter: 635.00 mm
+
+Battery Capacity: 20.000 Ah
+
 # App Settings
 
 ## General
