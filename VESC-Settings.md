@@ -20,6 +20,10 @@ Motor Current Max Brake: -10.00 A
 
 Absolute Maximum Current: 135.00 A
 
+Battery Current Max: 50.00 A
+
+Battery Current Max Regen: -10.00 A
+
 ### Voltage
 
 Battery Voltage Cutoff Start: 54.4 V
