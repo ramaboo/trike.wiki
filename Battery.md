@@ -1,4 +1,4 @@
-Voltage: 60V
+# 60V Battery
 
 Chemistry: LiFePO4
 
