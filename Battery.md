@@ -1,8 +1,11 @@
 Voltage (nominal): 60V
 
 Chemistry: LiFePO4
+
 Capacity 20Ah
+
 BMS: 50A
+
 Charging: 5A
 
 ![s-l1600 (2)](https://github.com/user-attachments/assets/9a160d84-b1cc-47d7-8b1e-908e2483e8e8)
