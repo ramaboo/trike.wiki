@@ -1,4 +1,4 @@
-Voltage (nominal): 60V
+Voltage: 60V
 
 Chemistry: LiFePO4
 
