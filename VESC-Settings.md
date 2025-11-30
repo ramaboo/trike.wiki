@@ -1,13 +1,32 @@
 # Motor Settings
+
 ## General
+
+### General
+
+Motor Type: FOC
+
+Invert Motor Direction: True
+
+### Current
+
+Motor Current Max: 90.00 A
+
+Motor Current Max Brake: -10.00 A
+
+Absolute Maximum Current: 135.00 A
+
+### Voltage
+
+Battery Voltage Cutoff Start: 54.4 V
+
+Battery Voltage Cutoff End: 50.0 V
+
 ### Temperature
 
 Sensor Type: NTC 10K at 25°C
 
 Beta Value: 3950.0 K
-
-
-
 
 # App Settings
 
