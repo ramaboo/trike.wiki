@@ -1,3 +1,7 @@
+# Firmware
+
+Version: 6.06
+
 # Motor Settings
 
 ## General
